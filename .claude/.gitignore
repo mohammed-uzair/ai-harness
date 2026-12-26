@@ -1,0 +1,4 @@
+# Only on this machine, never committed
+/local/
+/secrets/
+settings.local.json
